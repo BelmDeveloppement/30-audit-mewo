@@ -1,5 +1,5 @@
 /* © 2026 SAS BELM DEVELOPPEMENT. Tous droits réservés.
-   Questions des trois supports (Jour 1 v4, Jour 2 v4, Jour 3 v4) et étiquettes de page. Aucune clé de réponse (règles 33 et 42).
+   Questions des trois supports (Jour 1 v7, Jour 2 v5, Jour 3 v5) et étiquettes de page. Aucune clé de réponse (règles 33 et 42).
    Fichier produit par le script privé « fabriquer.js » : à régénérer si les PowerPoint changent. */
 AC.QUESTIONS = {
  "AUD30J1": {
