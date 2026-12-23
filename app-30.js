@@ -181,7 +181,7 @@
   // ---- test final (règle 33) : à son rythme, retour possible, validation définitive ----
   let banque = null, choixTest = null, numTest = 0, chargement = null;
   const testVisible = () => !!(etatTour && etatTour.test && (etatTour.test.e === 'ouvert' || (moi.test && moi.test.g === etatTour.test.g)) && !(etatTour.test.e === 'clos' && vue && vue.t > etatTour.test.t));
-  const chargerBanque = () => chargement = chargement || fetch('banque-30.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(b => banque = TF.depaqueter(b)).catch(() => { chargement = null; });
+  const chargerBanque = () => chargement = chargement || fetch('banque-30.json?v=5').then(r => { if (!r.ok) throw 0; return r.json(); }).then(b => banque = TF.depaqueter(b)).catch(() => { chargement = null; });
   function afficherTest() {
     const T = etatTour.test, id = APERCU ? 'apercu' : monPublic, msg = t => dire('test-message', t);
     const vide = t => { dire('test-etat', t); dire('test-enonce', ''); msg(''); el('test-grille').replaceChildren(); el('test-choix').replaceChildren(); ['test-prec', 'test-suiv', 'test-valider'].forEach(i => { el(i).hidden = true; }); };
@@ -409,7 +409,7 @@
     if (cleTest) return true;
     try {
       await chargerBanque();
-      await new Promise((ok, ko) => { const s = document.createElement('script'); s.src = 'banque-30-cles.js?v=4'; s.onload = ok; s.onerror = ko; document.head.append(s); });
+      await new Promise((ok, ko) => { const s = document.createElement('script'); s.src = 'banque-30-cles.js?v=5'; s.onload = ok; s.onerror = ko; document.head.append(s); });
       cleTest = await AC.CHIFFREMENT.dechiffrer(codeTour, AC.ENC_TEST); return !!banque;
     } catch (e) { cleTest = null; return false; }
   }
@@ -538,7 +538,7 @@
     const P = (b, t) => { const p = document.createElement('p'), g = document.createElement('strong'); g.textContent = b + ' '; p.append(g, t); return p; };
     z.replaceChildren(P('Question ' + q + '.', d.q), P(c.bs ? 'Bonnes réponses :' : 'Bonne réponse :', lettresBonnes(c).split('').map(l => l + '. ' + d.o[LET.indexOf(l)]).join(' · ')), P('Démarche :', c.det.d),
       ...d.o.map((o, i) => P(`${LET[i]} ${lettresBonnes(c).includes(LET[i]) ? '✓' : '✗'}${n ? ' · ' + rp[i] + ' réponse' + (rp[i] > 1 ? 's' : '') : ''} · ${o}`, '— ' + c.e[i])),
-      P('Le piège :', c.det.p), ...(c.det.x ? [P('Exemple (fictif) :', c.det.x)] : []), ...(c.det.r ? [P('Relance :', c.det.r)] : []), P('À retenir :', c.ret), P('Rôle en cybersécurité :', c.role), P('Source :', c.src), bouton('Masquer', () => { z.hidden = true; }, true));
+      P('Le piège :', c.det.p), ...(c.det.x ? [P(c.det.x.split(' : ')[0] + ' :', c.det.x.split(' : ').slice(1).join(' : '))] : []), ...(c.det.r ? [P('Relance :', c.det.r)] : []), P('À retenir :', c.ret), P('Rôle en cybersécurité :', c.role), P('Source :', c.src), bouton('Masquer', () => { z.hidden = true; }, true));
     z.hidden = false; if (force) z.scrollIntoView({ block: 'nearest' });
   }
   el('btn-detail').onclick = () => detailler(qCourante());
