@@ -1,5 +1,5 @@
 /* © 2026 SAS BELM DEVELOPPEMENT. Tous droits réservés.
-   Questions des trois supports (Jour 1 v8, Jour 2 v6, Jour 3 v6) et étiquettes de page. Aucune clé de réponse (règles 33 et 42).
+   Questions des trois supports (Jour 1 v10, Jour 2 v8, Jour 3 v8) et étiquettes de page. Aucune clé de réponse (règles 33 et 42).
    Fichier produit par le script privé « fabriquer.js » : à régénérer si les PowerPoint changent. */
 AC.QUESTIONS = {
  "AUD30J1": {
@@ -66,8 +66,8 @@ AC.QUESTIONS = {
     "p": 8,
     "q": "Parmi ces définitions, laquelle décrit le mieux un audit de sécurité ?",
     "o": [
-     "Un test automatisé qui dresse la liste de toutes les failles techniques connues d'un système d'information, sans autre contrôle",
      "Un examen méthodique, indépendant et documenté, qui compare l'existant à des critères fixés, preuves à l'appui",
+     "Un test automatisé qui dresse la liste de toutes les failles techniques connues d'un système d'information, sans autre contrôle",
      "Une enquête menée après un incident pour retrouver l'origine de l'attaque, reconstituer son déroulé et en identifier l'auteur",
      "Une visite de la direction pour vérifier que les équipes appliquent bien les consignes de travail"
     ]
@@ -78,9 +78,9 @@ AC.QUESTIONS = {
     "q": "Un administrateur affirme que les comptes des soignants partis sont désactivés le jour du départ. Quelle démarche rend votre constat solide ?",
     "o": [
      "Noter sa déclaration dans le rapport comme preuve suffisante",
+     "Corroborer par un export de l'annuaire (dernières connexions)",
      "Lui demander de signer une attestation de bonne foi",
-     "Se fier à la procédure écrite de départ, sans autre contrôle",
-     "Corroborer par un export de l'annuaire (dernières connexions)"
+     "Se fier à la procédure écrite de départ, sans autre contrôle"
     ]
    },
    {
@@ -112,9 +112,9 @@ AC.QUESTIONS = {
     "p": 20,
     "q": "Un prestataire reçoit seulement l'adresse publique du site de TéléSuivi, sans compte ni schéma, et doit se mettre à la place d'un attaquant extérieur. Quelle approche utilise-t-il ?",
     "o": [
-     "Un audit en boîte noire, sans information interne",
      "Un audit en boîte blanche, avec accès aux configurations",
      "Un audit de seconde partie, mené par un client",
+     "Un audit en boîte noire, sans information interne",
      "Une revue de direction annuelle"
     ]
    },
@@ -125,8 +125,8 @@ AC.QUESTIONS = {
     "o": [
      "Dans les 24 heures",
      "Dans les 30 jours",
-     "Dans les 72 heures après en avoir pris connaissance",
-     "Il n'y a aucun délai fixé"
+     "Il n'y a aucun délai fixé",
+     "Dans les 72 heures après en avoir pris connaissance"
     ]
    },
    {
@@ -147,8 +147,8 @@ AC.QUESTIONS = {
     "o": [
      "Collecter des preuves, cadrer l'audit, rédiger le rapport, analyser les constats, suivre les actions",
      "Rédiger le rapport, cadrer l'audit, collecter des preuves, analyser les constats, suivre les actions",
-     "Cadrer l'audit, collecter des preuves, analyser les constats, rédiger le rapport, suivre les actions",
-     "Cadrer l'audit, analyser les constats avant toute collecte, suivre les actions, puis collecter des preuves et rédiger le rapport"
+     "Cadrer l'audit, analyser les constats avant toute collecte, suivre les actions, puis collecter des preuves et rédiger le rapport",
+     "Cadrer l'audit, collecter des preuves, analyser les constats, rédiger le rapport, suivre les actions"
     ]
    },
    {
@@ -158,8 +158,8 @@ AC.QUESTIONS = {
     "o": [
      "Les équipes d'exploitation de TéléSuivi",
      "La direction des achats",
-     "Le support informatique de proximité",
-     "L'audit interne"
+     "L'audit interne",
+     "Le support informatique de proximité"
     ]
    },
    {
@@ -167,10 +167,10 @@ AC.QUESTIONS = {
     "p": 37,
     "q": "L'administrateur qui a configuré le pare-feu de TéléSuivi est aussi chargé d'auditer la configuration de ce pare-feu. Quel principe de l'audit est mis en cause ?",
     "o": [
+     "L'indépendance, car il contrôlerait son propre travail",
      "La confidentialité, car il connaît déjà les règles du pare-feu",
      "L'approche fondée sur la preuve, car il ne gardera aucune trace",
-     "La conscience professionnelle, car il manque de compétences techniques",
-     "L'indépendance, car il contrôlerait son propre travail"
+     "La conscience professionnelle, car il manque de compétences techniques"
     ]
    },
    {
@@ -215,10 +215,10 @@ AC.QUESTIONS = {
     "p": 55,
     "q": "Parmi ces éléments de TéléSuivi, lequel est un bien support (et non une valeur métier) ?",
     "o": [
-     "La passerelle qui relaie les mesures",
      "La continuité du suivi des patients fragiles pendant la nuit et le week-end",
      "La confiance des patients et de leurs familles dans le dispositif",
-     "Le respect du secret médical dans le traitement des données"
+     "Le respect du secret médical dans le traitement des données",
+     "La passerelle qui relaie les mesures"
     ]
    },
    {
@@ -227,8 +227,8 @@ AC.QUESTIONS = {
     "q": "Un capteur de TéléSuivi transmet une saturation en oxygène modifiée pendant le transfert, sans que personne ne s'en aperçoive. Quel critère de sécurité est atteint ?",
     "o": [
      "La disponibilité, car le service continue de recevoir des mesures",
-     "La confidentialité, car la mesure circule sur un réseau",
      "L'intégrité, car la donnée a été modifiée sans autorisation",
+     "La confidentialité, car la mesure circule sur un réseau",
      "La traçabilité, car on ne sait pas qui a modifié la mesure"
     ]
    },
@@ -238,9 +238,9 @@ AC.QUESTIONS = {
     "q": "L'auditeur veut repérer les comptes actifs d'anciens soignants qui ont quitté NOVARIA depuis plus de six mois. Quelle méthode est la plus adaptée ?",
     "o": [
      "Un scan de ports sur l'ensemble des serveurs de la plateforme TéléSuivi",
-     "Revue des comptes croisée avec le personnel",
      "Une analyse du code source de l'application mobile",
-     "Un scan de vulnérabilités sur les postes des soignants"
+     "Un scan de vulnérabilités sur les postes des soignants",
+     "Revue des comptes croisée avec le personnel"
     ]
    },
    {
@@ -272,10 +272,10 @@ AC.QUESTIONS = {
     "p": 79,
     "q": "Un vecteur CVSS indique AV:N, PR:N et UI:N. Que peut-on en déduire sur la faille ?",
     "o": [
-     "Elle est exploitable à distance, sans compte et sans action d'un utilisateur",
      "Elle exige un accès physique à la machine",
      "Elle ne peut être exploitée que par un administrateur",
-     "Elle est sans importance car son score est inconnu"
+     "Elle est sans importance car son score est inconnu",
+     "Elle est exploitable à distance, sans compte et sans action d'un utilisateur"
     ]
    },
    {
@@ -309,8 +309,8 @@ AC.QUESTIONS = {
     "o": [
      "Conforme : TLS 1.2 est accepté",
      "Sans objet : le certificat est valide",
-     "Non conforme : une version dépréciée reste acceptée et permet une rétrogradation",
-     "Conforme, car TLS 1.0 est la version la plus compatible"
+     "Conforme, car TLS 1.0 est la version la plus compatible",
+     "Non conforme : une version dépréciée reste acceptée et permet une rétrogradation"
     ]
    },
    {
@@ -319,9 +319,9 @@ AC.QUESTIONS = {
     "q": "Un export de scan signale une faille critique sur le serveur web de TéléSuivi. L'administrateur répond que son système applique les correctifs de sécurité de la distribution sans changer le numéro de version affiché. Que doit faire l'auditeur ?",
     "o": [
      "Inscrire la faille telle quelle dans le rapport en la qualifiant de critique",
+     "Confirmer par une seconde méthode (paquets installés) avant de qualifier",
      "Supprimer toute la section du scanner, car l'outil n'est pas fiable",
-     "Demander à l'éditeur du scanner de corriger le résultat",
-     "Confirmer par une seconde méthode (paquets installés) avant de qualifier"
+     "Demander à l'éditeur du scanner de corriger le résultat"
     ]
    },
    {
@@ -329,8 +329,8 @@ AC.QUESTIONS = {
     "p": 104,
     "q": "Quel enseignement d'audit tirer du cas Equifax de 2017 ?",
     "o": [
-     "Les failles connues ne sont dangereuses que lorsqu'aucun correctif n'existe encore",
      "Inventaire complet et vérification des correctifs, ensemble",
+     "Les failles connues ne sont dangereuses que lorsqu'aucun correctif n'existe encore",
      "Seul un test d'intrusion annuel suffit à détecter ce type de faille",
      "La criticité d'un portail public n'a pas besoin d'être suivie séparément"
     ]
@@ -434,8 +434,8 @@ AC.QUESTIONS = {
     "o": [
      "40 000 €",
      "20 000 €",
-     "160 000 €",
-     "10 000 €"
+     "10 000 €",
+     "160 000 €"
     ]
    },
    {
@@ -457,9 +457,9 @@ AC.QUESTIONS = {
     "q": "Dans le scénario « des cybercriminels veulent revendre des données de santé de TéléSuivi », quel élément est la source de risque ?",
     "o": [
      "Les dossiers patients hébergés sur la plateforme",
+     "Les cybercriminels revendeurs de données",
      "Le téléchargement massif de la base de dossiers",
-     "Le compte d'ancien soignant resté actif",
-     "Les cybercriminels revendeurs de données"
+     "Le compte d'ancien soignant resté actif"
     ]
    },
    {
@@ -468,9 +468,9 @@ AC.QUESTIONS = {
     "q": "Le seuil d'acceptation de NOVARIA est fixé à « tout risque de niveau Élevé est à traiter ». Un risque est évalué « Moyen ». Que dit la méthode ?",
     "o": [
      "Il doit être traité immédiatement, car tout risque doit l'être",
-     "Il est sous le seuil : on peut l'accepter et le surveiller",
      "Il doit être supprimé de la liste, car il est trop faible",
-     "Il devient Élevé dès qu'un contrôle est audité"
+     "Il devient Élevé dès qu'un contrôle est audité",
+     "Il est sous le seuil : on peut l'accepter et le surveiller"
     ]
    },
    {
@@ -479,8 +479,8 @@ AC.QUESTIONS = {
     "q": "Une mesure coûte 20 000 € par an et fait passer le coût annuel attendu de 50 000 € à 20 000 €. Quel est le retour sur investissement en sécurité ?",
     "o": [
      "150 %",
-     "10 %",
      "50 %",
+     "10 %",
      "200 %"
     ]
    },
@@ -491,8 +491,8 @@ AC.QUESTIONS = {
     "o": [
      "Réduire le risque en agissant sur la vulnérabilité",
      "Éviter le risque en renonçant à l'activité",
-     "Accepter le risque sans aucune autre mesure",
-     "Partager le risque avec un tiers"
+     "Partager le risque avec un tiers",
+     "Accepter le risque sans aucune autre mesure"
     ]
    },
    {
@@ -524,9 +524,9 @@ AC.QUESTIONS = {
     "p": 56,
     "q": "La procédure de revue trimestrielle des comptes de TéléSuivi est bien rédigée, mais aucune revue n'a eu lieu depuis neuf mois. Que conclut l'auditeur ?",
     "o": [
-     "Conception correcte, fonctionnement défaillant",
      "La conception et le fonctionnement sont tous deux défaillants",
      "Le contrôle est conforme, puisque la procédure existe",
+     "Conception correcte, fonctionnement défaillant",
      "Le contrôle n'est pas évaluable, faute de procédure"
     ]
    },
@@ -535,10 +535,10 @@ AC.QUESTIONS = {
     "p": 58,
     "q": "L'auditeur veut vérifier que la porte de la salle serveur de NOVARIA se referme bien et qu'aucun badge de visiteur n'est laissé sans surveillance. Quelle méthode de collecte de preuve utilise-t-il ?",
     "o": [
+     "L'observation, en constatant sur place le comportement réel",
      "L'examen des documents, en lisant la procédure d'accès aux locaux",
      "La réexécution, en répétant un calcul de l'équipe d'exploitation",
-     "L'entretien, en interrogeant le responsable des locaux",
-     "L'observation, en constatant sur place le comportement réel"
+     "L'entretien, en interrogeant le responsable des locaux"
     ]
    },
    {
@@ -547,8 +547,8 @@ AC.QUESTIONS = {
     "q": "Pour vérifier la suppression des comptes d'anciens soignants, l'équipe d'exploitation propose à l'auditeur une liste de 25 comptes « représentatifs ». Quelle est la bonne réaction ?",
     "o": [
      "Accepter, car l'équipe connaît mieux l'annuaire que l'auditeur",
-     "Refuser tout échantillon et contrôler les 400 comptes un par un",
      "Tirer lui-même l'échantillon, avec des comptes à privilèges",
+     "Refuser tout échantillon et contrôler les 400 comptes un par un",
      "Prendre les 25 premiers comptes de la liste alphabétique sans les justifier"
     ]
    },
@@ -582,8 +582,8 @@ AC.QUESTIONS = {
     "q": "Les journaux de la plateforme TéléSuivi sont conservés 7 jours alors que la PSSI exige 6 mois. Pourquoi est-ce un écart important pour un audit ?",
     "o": [
      "Les journaux prennent de la place sur les disques de la plateforme",
-     "Un auditeur doit toujours lire plus de journaux que nécessaire",
      "Une intrusion découverte tard ne pourrait pas être reconstituée",
+     "Un auditeur doit toujours lire plus de journaux que nécessaire",
      "La conservation n'est exigée que par les normes de qualité"
     ]
    },
@@ -592,10 +592,10 @@ AC.QUESTIONS = {
     "p": 75,
     "q": "Quelle séquence d'événements Windows signale le plus nettement une attaque par force brute qui a réussi ?",
     "o": [
-     "Des échecs 4625 répétés puis un 4624 de la même adresse",
      "Un seul événement 4625 isolé, survenu pendant la nuit",
      "Un événement 4624 à l'heure habituelle de travail, sans échec avant",
-     "Un événement 4625 suivi d'un autre 4625 sur un autre compte, deux jours plus tard"
+     "Un événement 4625 suivi d'un autre 4625 sur un autre compte, deux jours plus tard",
+     "Des échecs 4625 répétés puis un 4624 de la même adresse"
     ]
    },
    {
@@ -603,9 +603,9 @@ AC.QUESTIONS = {
     "p": 78,
     "q": "La PSSI exige le chiffrement des flux de la plateforme. L'audit constate que le port 443 est actif, mais que le port 80 reste ouvert sans redirection. Quel verdict est le plus juste ?",
     "o": [
+     "Partiellement conforme : chiffrement non imposé partout",
      "Non conforme, car il existe au moins un flux non chiffré possible",
      "Conforme, car le chiffrement HTTPS est en place sur le port 443",
-     "Partiellement conforme : chiffrement non imposé partout",
      "Non évaluable, car l'audit ne couvre pas les ports"
     ]
    },
@@ -615,9 +615,9 @@ AC.QUESTIONS = {
     "q": "Une organisation conserve trois copies de ses données sur le même type de disque, dans le même local. Quel écart relève l'auditeur au regard de la règle 3-2-1 ?",
     "o": [
      "Aucun écart, car il y a bien trois copies de chaque donnée",
+     "Pas de copie hors site, ni de support différent",
      "Trop de copies, ce qui augmente la surface d'exposition",
-     "Les copies devraient toutes rester accessibles sur le réseau interne",
-     "Pas de copie hors site, ni de support différent"
+     "Les copies devraient toutes rester accessibles sur le réseau interne"
     ]
    },
    {
@@ -626,9 +626,9 @@ AC.QUESTIONS = {
     "q": "Deux vulnérabilités sont signalées. V-A : score 9,0, serveur de test isolé du réseau, criticité 1. V-B : score 5,3, plateforme exposée à Internet, criticité 4. Laquelle faut-il traiter en premier ?",
     "o": [
      "V-A, car son score est le plus élevé des deux",
-     "V-B, car elle est exposée sur un actif critique",
      "Aucune, car toutes deux sont sous le seuil de gravité",
-     "Les deux en même temps, sans les départager"
+     "Les deux en même temps, sans les départager",
+     "V-B, car elle est exposée sur un actif critique"
     ]
    },
    {
@@ -691,8 +691,8 @@ AC.QUESTIONS = {
     "o": [
      "Rien de précis : deux copies identiques d'un même fichier peuvent avoir des empreintes différentes",
      "Le fichier est authentique : une empreinte différente prouve qu'il a été re-signé",
-     "Le fichier a été modifié ou corrompu depuis la collecte, sa valeur de preuve est compromise",
-     "L'algorithme SHA-256 est dépassé et doit être remplacé par MD5"
+     "L'algorithme SHA-256 est dépassé et doit être remplacé par MD5",
+     "Le fichier a été modifié ou corrompu depuis la collecte, sa valeur de preuve est compromise"
     ]
    },
    {
@@ -701,8 +701,8 @@ AC.QUESTIONS = {
     "q": "Quelle section d'un rapport d'audit doit être lisible seule par la direction de NOVARIA, sans connaissance technique ?",
     "o": [
      "Les annexes techniques, qui détaillent chaque extrait d'export",
-     "Le résumé pour la direction, avec conclusions et décisions",
      "La section méthode, qui décrit les outils et échantillons",
+     "Le résumé pour la direction, avec conclusions et décisions",
      "La liste des constats, un par un, classés par numéro"
     ]
    },
@@ -724,10 +724,10 @@ AC.QUESTIONS = {
     "p": 19,
     "q": "Quelle formulation d'un constat est la plus adaptée à un rapport d'audit ?",
     "o": [
+     "Aucune revue des comptes depuis le 12 mai ; deux comptes d'anciens soignants actifs",
      "L'équipe d'exploitation n'a visiblement jamais pris la sécurité des comptes au sérieux, ce qui est inacceptable",
      "Il faudrait que quelqu'un vérifie un peu plus les comptes",
-     "La gestion des comptes semble laisser à désirer",
-     "Aucune revue des comptes depuis le 12 mai ; deux comptes d'anciens soignants actifs"
+     "La gestion des comptes semble laisser à désirer"
     ]
    },
    {
@@ -736,8 +736,8 @@ AC.QUESTIONS = {
     "q": "Une faille de score CVSS 6,5 touche la plateforme TéléSuivi, exposée à Internet et critique pour les soins. Quel niveau de gravité retenez-vous avec la règle de relèvement ?",
     "o": [
      "Observation, car le score est inférieur à 7 sur l'échelle CVSS",
-     "Majeur : Mineur relevé d'un cran (exposition, criticité)",
      "Mineur, car le score CVSS fait foi sans ajustement",
+     "Majeur : Mineur relevé d'un cran (exposition, criticité)",
      "Critique, car l'actif est exposé à Internet"
     ]
    },
@@ -746,10 +746,10 @@ AC.QUESTIONS = {
     "p": 27,
     "q": "Vous devez permettre au DSI de vérifier que le rapport PDF reçu a bien été émis par l'auditeur et n'a pas été modifié. Quelle solution choisir ?",
     "o": [
+     "Joindre une signature numérique détachée, vérifiable par clé publique",
      "Protéger le PDF par un mot de passe communiqué dans le même courriel",
      "Chiffrer le fichier avec une clé symétrique partagée avec toute l'équipe",
-     "Envoyer le fichier depuis l'adresse de messagerie habituelle de l'auditeur",
-     "Joindre une signature numérique détachée, vérifiable par clé publique"
+     "Envoyer le fichier depuis l'adresse de messagerie habituelle de l'auditeur"
     ]
    },
    {
@@ -768,8 +768,8 @@ AC.QUESTIONS = {
     "p": 35,
     "q": "Correctif critique absent depuis six mois. Pourquoi 1 : maintenance annulée. 2 : arrêt refusé par le service médical. 3 : aucun repli pour les soins. 4 : serveur non redondé. Quelle cause racine traiter ?",
     "o": [
-     "La fenêtre de maintenance du week-end a été annulée au dernier moment",
      "Le serveur n'est pas redondé, donc tout arrêt est impossible",
+     "La fenêtre de maintenance du week-end a été annulée au dernier moment",
      "Le service médical refuse systématiquement tout arrêt le week-end",
      "Le correctif n'a pas été téléchargé"
     ]
@@ -825,8 +825,8 @@ AC.QUESTIONS = {
     "p": 52,
     "q": "L'administrateur affirme avoir corrigé la version du serveur web. Quelle preuve permet à l'auditeur de clôturer l'action ?",
     "o": [
-     "Un courriel de l'administrateur indiquant que la mise à jour est faite",
      "Une nouvelle lecture du scan montrant la faille disparue",
+     "Un courriel de l'administrateur indiquant que la mise à jour est faite",
      "L'avis favorable du chef de service de l'administrateur",
      "Le ticket du service informatique marqué « terminé »"
     ]
@@ -838,8 +838,8 @@ AC.QUESTIONS = {
     "o": [
      "Le nombre de réunions organisées sur la sécurité dans l'année",
      "Le montant du budget informatique de l'année",
-     "Le nombre de pages du rapport d'audit remis à la direction",
-     "Le nombre de comptes orphelins trouvés à chaque revue"
+     "Le nombre de comptes orphelins trouvés à chaque revue",
+     "Le nombre de pages du rapport d'audit remis à la direction"
     ]
    },
    {
@@ -847,8 +847,8 @@ AC.QUESTIONS = {
     "p": 61,
     "q": "Un établissement dispose d'une politique de sécurité formelle, appliquée à chaque projet et revue chaque année, mais ses pratiques ne s'adaptent pas automatiquement à l'évolution des menaces. Quel niveau du cadre NIST CSF lui correspond ?",
     "o": [
-     "Niveau 1, Partiel",
      "Niveau 3, Répétable",
+     "Niveau 1, Partiel",
      "Niveau 4, Adaptatif",
      "Niveau 2, Informé par le risque"
     ]
