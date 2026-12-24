@@ -1,69 +1,69 @@
 /* © 2026 SAS BELM DEVELOPPEMENT. Tous droits réservés.
-   Questions des trois supports (Jour 1 v7, Jour 2 v5, Jour 3 v5) et étiquettes de page. Aucune clé de réponse (règles 33 et 42).
+   Questions des trois supports (Jour 1 v8, Jour 2 v6, Jour 3 v6) et étiquettes de page. Aucune clé de réponse (règles 33 et 42).
    Fichier produit par le script privé « fabriquer.js » : à régénérer si les PowerPoint changent. */
 AC.QUESTIONS = {
  "AUD30J1": {
   "titre": "Jour 1 · Introduction à l'audit et vulnérabilités",
   "pages": {
-   "7": "QJ1-1",
-   "8": "QJ1-1:c",
-   "11": "QJ1-2",
-   "12": "QJ1-2:c",
-   "13": "QJ1-3",
-   "14": "QJ1-3:c",
-   "16": "QJ1-4",
-   "17": "QJ1-4:c",
-   "19": "QJ1-5",
-   "20": "QJ1-5:c",
-   "24": "QJ1-6",
-   "25": "QJ1-6:c",
-   "26": "QJ1-7",
-   "27": "QJ1-7:c",
-   "30": "QJ1-8",
-   "31": "QJ1-8:c",
-   "34": "QJ1-9",
-   "35": "QJ1-9:c",
-   "36": "QJ1-10",
-   "37": "QJ1-10:c",
-   "40": "QJ1-11",
-   "41": "QJ1-11:c",
-   "44": "QJ1-12",
-   "45": "QJ1-12:c",
-   "47": "QJ1-13",
-   "48": "QJ1-13:c",
-   "49": "Ex1",
-   "50": "ex1",
-   "51": "Ex1:c",
-   "54": "QJ1-14",
-   "55": "QJ1-14:c",
-   "60": "QJ1-15",
-   "61": "QJ1-15:c",
-   "64": "QJ1-16",
-   "65": "QJ1-16:c",
-   "73": "QJ1-17",
-   "74": "QJ1-17:c",
-   "75": "QJ1-18",
-   "76": "QJ1-18:c",
-   "78": "QJ1-19",
-   "79": "QJ1-19:c",
-   "81": "QJ1-20",
-   "82": "QJ1-20:c",
-   "85": "QJ1-21",
-   "86": "QJ1-21:c",
-   "89": "QJ1-22",
-   "90": "QJ1-22:c",
-   "92": "QJ1-23",
-   "93": "QJ1-23:c",
-   "98": "Ex2",
-   "99": "ex2",
-   "100": "Ex2:c",
-   "103": "QJ1-24",
-   "104": "QJ1-24:c"
+   "8": "QJ1-1",
+   "9": "QJ1-1:c",
+   "12": "QJ1-2",
+   "13": "QJ1-2:c",
+   "14": "QJ1-3",
+   "15": "QJ1-3:c",
+   "17": "QJ1-4",
+   "18": "QJ1-4:c",
+   "20": "QJ1-5",
+   "21": "QJ1-5:c",
+   "25": "QJ1-6",
+   "26": "QJ1-6:c",
+   "27": "QJ1-7",
+   "28": "QJ1-7:c",
+   "31": "QJ1-8",
+   "32": "QJ1-8:c",
+   "35": "QJ1-9",
+   "36": "QJ1-9:c",
+   "37": "QJ1-10",
+   "38": "QJ1-10:c",
+   "41": "QJ1-11",
+   "42": "QJ1-11:c",
+   "45": "QJ1-12",
+   "46": "QJ1-12:c",
+   "48": "QJ1-13",
+   "49": "QJ1-13:c",
+   "50": "Ex1",
+   "51": "ex1",
+   "52": "Ex1:c",
+   "55": "QJ1-14",
+   "56": "QJ1-14:c",
+   "61": "QJ1-15",
+   "62": "QJ1-15:c",
+   "65": "QJ1-16",
+   "66": "QJ1-16:c",
+   "74": "QJ1-17",
+   "75": "QJ1-17:c",
+   "76": "QJ1-18",
+   "77": "QJ1-18:c",
+   "79": "QJ1-19",
+   "80": "QJ1-19:c",
+   "82": "QJ1-20",
+   "83": "QJ1-20:c",
+   "86": "QJ1-21",
+   "87": "QJ1-21:c",
+   "90": "QJ1-22",
+   "91": "QJ1-22:c",
+   "93": "QJ1-23",
+   "94": "QJ1-23:c",
+   "99": "Ex2",
+   "100": "ex2",
+   "101": "Ex2:c",
+   "104": "QJ1-24",
+   "105": "QJ1-24:c"
   },
   "qs": [
    {
     "num": "J1-1",
-    "p": 7,
+    "p": 8,
     "q": "Parmi ces définitions, laquelle décrit le mieux un audit de sécurité ?",
     "o": [
      "Un test automatisé qui dresse la liste de toutes les failles techniques connues d'un système d'information, sans autre contrôle",
@@ -74,7 +74,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-2",
-    "p": 11,
+    "p": 12,
     "q": "Un administrateur affirme que les comptes des soignants partis sont désactivés le jour du départ. Quelle démarche rend votre constat solide ?",
     "o": [
      "Noter sa déclaration dans le rapport comme preuve suffisante",
@@ -85,7 +85,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-3",
-    "p": 13,
+    "p": 14,
     "q": "Le RSSI de NOVARIA demande à l'équipe sécurité interne de vérifier si TéléSuivi respecte la politique de sécurité de l'établissement. De quel type d'audit s'agit-il ?",
     "o": [
      "Un audit de tierce partie, mené par un organisme extérieur qui délivre une certification",
@@ -96,7 +96,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-4",
-    "p": 16,
+    "p": 17,
     "q": "Quelles activités font partie des cinq activités d'audit du référentiel PASSI de l'ANSSI ? (plusieurs réponses)",
     "o": [
      "Audit de la satisfaction des patients",
@@ -109,7 +109,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-5",
-    "p": 19,
+    "p": 20,
     "q": "Un prestataire reçoit seulement l'adresse publique du site de TéléSuivi, sans compte ni schéma, et doit se mettre à la place d'un attaquant extérieur. Quelle approche utilise-t-il ?",
     "o": [
      "Un audit en boîte noire, sans information interne",
@@ -120,7 +120,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-6",
-    "p": 24,
+    "p": 25,
     "q": "Un ordinateur d'auditeur contenant un export d'annuaire est volé. Dans quel délai maximal le responsable de traitement doit-il, en principe, notifier la violation à l'autorité de contrôle ?",
     "o": [
      "Dans les 24 heures",
@@ -131,7 +131,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-7",
-    "p": 26,
+    "p": 27,
     "q": "Avant de lancer un scan de vulnérabilités sur les serveurs de TéléSuivi, quel document protège à la fois l'auditeur et l'établissement ?",
     "o": [
      "Une autorisation écrite et signée précisant le périmètre, les dates et les méthodes autorisées",
@@ -142,7 +142,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-8",
-    "p": 30,
+    "p": 31,
     "q": "Quel est l'ordre logique d'un audit de sécurité ?",
     "o": [
      "Collecter des preuves, cadrer l'audit, rédiger le rapport, analyser les constats, suivre les actions",
@@ -153,7 +153,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-9",
-    "p": 34,
+    "p": 35,
     "q": "Dans le modèle des trois lignes, quelle fonction apporte l'assurance indépendante à la gouvernance ?",
     "o": [
      "Les équipes d'exploitation de TéléSuivi",
@@ -164,7 +164,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-10",
-    "p": 36,
+    "p": 37,
     "q": "L'administrateur qui a configuré le pare-feu de TéléSuivi est aussi chargé d'auditer la configuration de ce pare-feu. Quel principe de l'audit est mis en cause ?",
     "o": [
      "La confidentialité, car il connaît déjà les règles du pare-feu",
@@ -175,7 +175,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-11",
-    "p": 40,
+    "p": 41,
     "q": "Quelles clauses de l'ISO/IEC 27001:2022 portent directement sur l'audit interne, la revue et les actions correctives ? (plusieurs réponses)",
     "o": [
      "Clause 5.2 : politique de sécurité de l'information",
@@ -188,7 +188,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-12",
-    "p": 44,
+    "p": 45,
     "q": "Un auditeur veut vérifier que la procédure de sauvegarde de TéléSuivi est connue et appliquée par les équipes. Quelle méthode est la plus adaptée ?",
     "o": [
      "Un scan de ports sur les serveurs de sauvegarde et de stockage de l'établissement",
@@ -199,7 +199,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-13",
-    "p": 47,
+    "p": 48,
     "q": "Que doit contenir une fiche de cadrage d'audit avant le moindre scan ? (plusieurs réponses)",
     "o": [
      "Le mot de passe administrateur du client pour tester plus vite",
@@ -212,7 +212,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-14",
-    "p": 54,
+    "p": 55,
     "q": "Parmi ces éléments de TéléSuivi, lequel est un bien support (et non une valeur métier) ?",
     "o": [
      "La passerelle qui relaie les mesures",
@@ -223,7 +223,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-15",
-    "p": 60,
+    "p": 61,
     "q": "Un capteur de TéléSuivi transmet une saturation en oxygène modifiée pendant le transfert, sans que personne ne s'en aperçoive. Quel critère de sécurité est atteint ?",
     "o": [
      "La disponibilité, car le service continue de recevoir des mesures",
@@ -234,7 +234,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-16",
-    "p": 64,
+    "p": 65,
     "q": "L'auditeur veut repérer les comptes actifs d'anciens soignants qui ont quitté NOVARIA depuis plus de six mois. Quelle méthode est la plus adaptée ?",
     "o": [
      "Un scan de ports sur l'ensemble des serveurs de la plateforme TéléSuivi",
@@ -245,7 +245,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-17",
-    "p": 73,
+    "p": 74,
     "q": "Un scan de la plateforme TéléSuivi signale une faille dont le score de base CVSS est de 9,1. Quelle gravité qualitative cela correspond-il ?",
     "o": [
      "Moyenne",
@@ -256,7 +256,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-18",
-    "p": 75,
+    "p": 76,
     "q": "Pourquoi le score CVSS de base ne suffit-il pas à classer les vulnérabilités de TéléSuivi par priorité ? (plusieurs réponses)",
     "o": [
      "Il ne tient pas compte de l'exposition réelle : un serveur non joignable depuis Internet est moins urgent",
@@ -269,7 +269,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-19",
-    "p": 78,
+    "p": 79,
     "q": "Un vecteur CVSS indique AV:N, PR:N et UI:N. Que peut-on en déduire sur la faille ?",
     "o": [
      "Elle est exploitable à distance, sans compte et sans action d'un utilisateur",
@@ -280,7 +280,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-20",
-    "p": 81,
+    "p": 82,
     "q": "Dans un export Nmap, un port est indiqué « filtered ». Que signifie cet état ?",
     "o": [
      "Un service écoute sur ce port et accepte les connexions",
@@ -291,7 +291,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-21",
-    "p": 85,
+    "p": 86,
     "q": "L'export suivant provient d'un scan fictif de la plateforme.",
     "o": [
      "Le service web non chiffré (80/tcp)",
@@ -304,7 +304,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-22",
-    "p": 89,
+    "p": 90,
     "q": "Un serveur web de TéléSuivi accepte TLS 1.0 en plus de TLS 1.2. Quel constat formulez-vous ?",
     "o": [
      "Conforme : TLS 1.2 est accepté",
@@ -315,7 +315,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-23",
-    "p": 92,
+    "p": 93,
     "q": "Un export de scan signale une faille critique sur le serveur web de TéléSuivi. L'administrateur répond que son système applique les correctifs de sécurité de la distribution sans changer le numéro de version affiché. Que doit faire l'auditeur ?",
     "o": [
      "Inscrire la faille telle quelle dans le rapport en la qualifiant de critique",
@@ -326,7 +326,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J1-24",
-    "p": 103,
+    "p": 104,
     "q": "Quel enseignement d'audit tirer du cas Equifax de 2017 ?",
     "o": [
      "Les failles connues ne sont dangereuses que lorsqu'aucun correctif n'existe encore",
@@ -340,61 +340,61 @@ AC.QUESTIONS = {
  "AUD30J2": {
   "titre": "Jour 2 · Risques et contrôles",
   "pages": {
-   "7": "QJ2-1",
-   "8": "QJ2-1:c",
-   "11": "QJ2-2",
-   "12": "QJ2-2:c",
-   "15": "QJ2-3",
-   "16": "QJ2-3:c",
-   "19": "QJ2-4",
-   "20": "QJ2-4:c",
-   "21": "QJ2-5",
-   "22": "QJ2-5:c",
-   "25": "QJ2-6",
-   "26": "QJ2-6:c",
-   "30": "QJ2-7",
-   "31": "QJ2-7:c",
-   "34": "QJ2-8",
-   "35": "QJ2-8:c",
-   "38": "QJ2-9",
-   "39": "QJ2-9:c",
-   "41": "Ex3",
-   "42": "ex3",
-   "43": "Ex3:c",
-   "46": "QJ2-10",
-   "47": "QJ2-10:c",
-   "51": "QJ2-11",
-   "52": "QJ2-11:c",
-   "55": "QJ2-12",
-   "56": "QJ2-12:c",
-   "57": "QJ2-13",
-   "58": "QJ2-13:c",
-   "61": "QJ2-14",
-   "62": "QJ2-14:c",
-   "64": "QJ2-15",
-   "65": "QJ2-15:c",
-   "69": "QJ2-16",
-   "70": "QJ2-16:c",
-   "71": "QJ2-17",
-   "72": "QJ2-17:c",
-   "74": "QJ2-18",
-   "75": "QJ2-18:c",
-   "77": "QJ2-19",
-   "78": "QJ2-19:c",
-   "81": "QJ2-20",
-   "82": "QJ2-20:c",
-   "84": "QJ2-21",
-   "85": "QJ2-21:c",
-   "88": "QJ2-22",
-   "89": "QJ2-22:c",
-   "92": "Ex4",
-   "93": "ex4",
-   "94": "Ex4:c"
+   "8": "QJ2-1",
+   "9": "QJ2-1:c",
+   "12": "QJ2-2",
+   "13": "QJ2-2:c",
+   "16": "QJ2-3",
+   "17": "QJ2-3:c",
+   "20": "QJ2-4",
+   "21": "QJ2-4:c",
+   "22": "QJ2-5",
+   "23": "QJ2-5:c",
+   "26": "QJ2-6",
+   "27": "QJ2-6:c",
+   "31": "QJ2-7",
+   "32": "QJ2-7:c",
+   "35": "QJ2-8",
+   "36": "QJ2-8:c",
+   "39": "QJ2-9",
+   "40": "QJ2-9:c",
+   "42": "Ex3",
+   "43": "ex3",
+   "44": "Ex3:c",
+   "47": "QJ2-10",
+   "48": "QJ2-10:c",
+   "52": "QJ2-11",
+   "53": "QJ2-11:c",
+   "56": "QJ2-12",
+   "57": "QJ2-12:c",
+   "58": "QJ2-13",
+   "59": "QJ2-13:c",
+   "62": "QJ2-14",
+   "63": "QJ2-14:c",
+   "65": "QJ2-15",
+   "66": "QJ2-15:c",
+   "70": "QJ2-16",
+   "71": "QJ2-16:c",
+   "72": "QJ2-17",
+   "73": "QJ2-17:c",
+   "75": "QJ2-18",
+   "76": "QJ2-18:c",
+   "78": "QJ2-19",
+   "79": "QJ2-19:c",
+   "82": "QJ2-20",
+   "83": "QJ2-20:c",
+   "85": "QJ2-21",
+   "86": "QJ2-21:c",
+   "89": "QJ2-22",
+   "90": "QJ2-22:c",
+   "93": "Ex4",
+   "94": "ex4",
+   "95": "Ex4:c"
   },
   "qs": [
    {
     "num": "J2-1",
-    "p": 7,
+    "p": 8,
     "q": "Dans le scénario « un cybercriminel exploite un compte d'ancien soignant resté actif pour lire des dossiers patients », quel élément est la vulnérabilité ?",
     "o": [
      "Le cybercriminel qui cherche des données de santé à revendre",
@@ -405,7 +405,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J2-2",
-    "p": 11,
+    "p": 12,
     "q": "Quels ateliers font partie de la démarche EBIOS Risk Manager ? (plusieurs réponses)",
     "o": [
      "Atelier 2 : sources de risque",
@@ -418,7 +418,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J2-3",
-    "p": 15,
+    "p": 16,
     "q": "La direction de NOVARIA veut décider s'il vaut mieux investir dans le chiffrement des sauvegardes ou dans une cyber-assurance. Quelle approche l'aidera le mieux à comparer les deux ?",
     "o": [
      "Une approche quantitative, avec un coût annuel avant et après",
@@ -429,7 +429,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J2-4",
-    "p": 19,
+    "p": 20,
     "q": "Un poste d'administration vaut 80 000 € ; un incident en détruirait 50 % ; on attend 1 incident tous les 4 ans (ARO = 0,25). Quel est le coût annuel attendu (ALE) ?",
     "o": [
      "40 000 €",
@@ -440,7 +440,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J2-5",
-    "p": 21,
+    "p": 22,
     "q": "Quelles sont les limites d'un calcul de coût annuel attendu comme celui de l'ALE ? (plusieurs réponses)",
     "o": [
      "Il est toujours exact à l'euro près si l'on utilise un tableur",
@@ -453,7 +453,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J2-6",
-    "p": 25,
+    "p": 26,
     "q": "Dans le scénario « des cybercriminels veulent revendre des données de santé de TéléSuivi », quel élément est la source de risque ?",
     "o": [
      "Les dossiers patients hébergés sur la plateforme",
@@ -464,7 +464,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J2-7",
-    "p": 30,
+    "p": 31,
     "q": "Le seuil d'acceptation de NOVARIA est fixé à « tout risque de niveau Élevé est à traiter ». Un risque est évalué « Moyen ». Que dit la méthode ?",
     "o": [
      "Il doit être traité immédiatement, car tout risque doit l'être",
@@ -475,7 +475,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J2-8",
-    "p": 34,
+    "p": 35,
     "q": "Une mesure coûte 20 000 € par an et fait passer le coût annuel attendu de 50 000 € à 20 000 €. Quel est le retour sur investissement en sécurité ?",
     "o": [
      "150 %",
@@ -486,7 +486,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J2-9",
-    "p": 38,
+    "p": 39,
     "q": "NOVARIA souscrit une cyber-assurance pour couvrir une partie des pertes d'une fuite de données. Quelle option de traitement du risque cela représente-t-il ?",
     "o": [
      "Réduire le risque en agissant sur la vulnérabilité",
@@ -497,7 +497,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J2-10",
-    "p": 46,
+    "p": 47,
     "q": "Une sauvegarde chiffrée et testée chaque trimestre permet de restaurer la base de dossiers après un rançongiciel. De quel type de contrôle s'agit-il ?",
     "o": [
      "Un contrôle préventif, car il empêche l'attaque de se produire",
@@ -508,7 +508,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J2-11",
-    "p": 51,
+    "p": 52,
     "q": "Quels sont les thèmes de mesures de l'ISO/IEC 27002:2022 ? (plusieurs réponses)",
     "o": [
      "Mesures organisationnelles",
@@ -521,7 +521,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J2-12",
-    "p": 55,
+    "p": 56,
     "q": "La procédure de revue trimestrielle des comptes de TéléSuivi est bien rédigée, mais aucune revue n'a eu lieu depuis neuf mois. Que conclut l'auditeur ?",
     "o": [
      "Conception correcte, fonctionnement défaillant",
@@ -532,7 +532,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J2-13",
-    "p": 57,
+    "p": 58,
     "q": "L'auditeur veut vérifier que la porte de la salle serveur de NOVARIA se referme bien et qu'aucun badge de visiteur n'est laissé sans surveillance. Quelle méthode de collecte de preuve utilise-t-il ?",
     "o": [
      "L'examen des documents, en lisant la procédure d'accès aux locaux",
@@ -543,7 +543,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J2-14",
-    "p": 61,
+    "p": 62,
     "q": "Pour vérifier la suppression des comptes d'anciens soignants, l'équipe d'exploitation propose à l'auditeur une liste de 25 comptes « représentatifs ». Quelle est la bonne réaction ?",
     "o": [
      "Accepter, car l'équipe connaît mieux l'annuaire que l'auditeur",
@@ -554,7 +554,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J2-15",
-    "p": 64,
+    "p": 65,
     "q": "L'auditeur contrôle 30 comptes tirés au hasard et ne trouve aucun écart. Que peut-il conclure avec prudence ?",
     "o": [
      "Aucun compte de l'ensemble de l'établissement n'est en situation d'écart",
@@ -565,7 +565,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J2-16",
-    "p": 69,
+    "p": 70,
     "q": "Dans l'extrait de journal fictif, douze échecs d'ouverture de session sur un même compte sont suivis d'une réussite depuis la même adresse extérieure. Quelles conclusions sont justifiées par ces seules preuves ? (plusieurs réponses)",
     "o": [
      "Un attaquant identifié, dont on connaît le nom et l'employeur",
@@ -578,7 +578,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J2-17",
-    "p": 71,
+    "p": 72,
     "q": "Les journaux de la plateforme TéléSuivi sont conservés 7 jours alors que la PSSI exige 6 mois. Pourquoi est-ce un écart important pour un audit ?",
     "o": [
      "Les journaux prennent de la place sur les disques de la plateforme",
@@ -589,7 +589,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J2-18",
-    "p": 74,
+    "p": 75,
     "q": "Quelle séquence d'événements Windows signale le plus nettement une attaque par force brute qui a réussi ?",
     "o": [
      "Des échecs 4625 répétés puis un 4624 de la même adresse",
@@ -600,7 +600,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J2-19",
-    "p": 77,
+    "p": 78,
     "q": "La PSSI exige le chiffrement des flux de la plateforme. L'audit constate que le port 443 est actif, mais que le port 80 reste ouvert sans redirection. Quel verdict est le plus juste ?",
     "o": [
      "Non conforme, car il existe au moins un flux non chiffré possible",
@@ -611,7 +611,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J2-20",
-    "p": 81,
+    "p": 82,
     "q": "Une organisation conserve trois copies de ses données sur le même type de disque, dans le même local. Quel écart relève l'auditeur au regard de la règle 3-2-1 ?",
     "o": [
      "Aucun écart, car il y a bien trois copies de chaque donnée",
@@ -622,7 +622,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J2-21",
-    "p": 84,
+    "p": 85,
     "q": "Deux vulnérabilités sont signalées. V-A : score 9,0, serveur de test isolé du réseau, criticité 1. V-B : score 5,3, plateforme exposée à Internet, criticité 4. Laquelle faut-il traiter en premier ?",
     "o": [
      "V-A, car son score est le plus élevé des deux",
@@ -633,7 +633,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J2-22",
-    "p": 88,
+    "p": 89,
     "q": "Un résultat Greenbone affiche une sévérité de 9,8 mais une qualité de détection (QoD) de 30 %. Quelle démarche est la plus prudente ?",
     "o": [
      "La classer en priorité 1 sans autre vérification, car 9,8 est une note élevée",
@@ -649,39 +649,39 @@ AC.QUESTIONS = {
   "pages": {
    "8": "QJ3-1",
    "9": "QJ3-1:c",
-   "13": "QJ3-2",
-   "14": "QJ3-2:c",
-   "16": "QJ3-3",
-   "17": "QJ3-3:c",
-   "18": "QJ3-4",
-   "19": "QJ3-4:c",
-   "21": "QJ3-5",
-   "22": "QJ3-5:c",
-   "26": "QJ3-6",
-   "27": "QJ3-6:c",
-   "30": "QJ3-7",
-   "31": "QJ3-7:c",
-   "34": "QJ3-8",
-   "35": "QJ3-8:c",
-   "37": "QJ3-9",
-   "38": "QJ3-9:c",
-   "41": "QJ3-10",
-   "42": "QJ3-10:c",
-   "43": "QJ3-11",
-   "44": "QJ3-11:c",
-   "47": "QJ3-12",
-   "48": "QJ3-12:c",
-   "51": "QJ3-13",
-   "52": "QJ3-13:c",
-   "53": "QJ3-14",
-   "54": "QJ3-14:c",
-   "60": "QJ3-15",
-   "61": "QJ3-15:c",
-   "63": "Ex5",
-   "64": "ex5",
-   "66": "Ex5:c",
-   "70": "TEST",
-   "71": "TEST:c"
+   "14": "QJ3-2",
+   "15": "QJ3-2:c",
+   "17": "QJ3-3",
+   "18": "QJ3-3:c",
+   "19": "QJ3-4",
+   "20": "QJ3-4:c",
+   "22": "QJ3-5",
+   "23": "QJ3-5:c",
+   "27": "QJ3-6",
+   "28": "QJ3-6:c",
+   "31": "QJ3-7",
+   "32": "QJ3-7:c",
+   "35": "QJ3-8",
+   "36": "QJ3-8:c",
+   "38": "QJ3-9",
+   "39": "QJ3-9:c",
+   "42": "QJ3-10",
+   "43": "QJ3-10:c",
+   "44": "QJ3-11",
+   "45": "QJ3-11:c",
+   "48": "QJ3-12",
+   "49": "QJ3-12:c",
+   "52": "QJ3-13",
+   "53": "QJ3-13:c",
+   "54": "QJ3-14",
+   "55": "QJ3-14:c",
+   "61": "QJ3-15",
+   "62": "QJ3-15:c",
+   "64": "Ex5",
+   "65": "ex5",
+   "67": "Ex5:c",
+   "71": "TEST",
+   "72": "TEST:c"
   },
   "qs": [
    {
@@ -697,7 +697,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J3-2",
-    "p": 13,
+    "p": 14,
     "q": "Quelle section d'un rapport d'audit doit être lisible seule par la direction de NOVARIA, sans connaissance technique ?",
     "o": [
      "Les annexes techniques, qui détaillent chaque extrait d'export",
@@ -708,7 +708,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J3-3",
-    "p": 16,
+    "p": 17,
     "q": "Quels éléments doit contenir un constat d'audit complet ? (plusieurs réponses)",
     "o": [
      "La règle ou le critère auquel on compare",
@@ -721,7 +721,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J3-4",
-    "p": 18,
+    "p": 19,
     "q": "Quelle formulation d'un constat est la plus adaptée à un rapport d'audit ?",
     "o": [
      "L'équipe d'exploitation n'a visiblement jamais pris la sécurité des comptes au sérieux, ce qui est inacceptable",
@@ -732,7 +732,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J3-5",
-    "p": 21,
+    "p": 22,
     "q": "Une faille de score CVSS 6,5 touche la plateforme TéléSuivi, exposée à Internet et critique pour les soins. Quel niveau de gravité retenez-vous avec la règle de relèvement ?",
     "o": [
      "Observation, car le score est inférieur à 7 sur l'échelle CVSS",
@@ -743,7 +743,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J3-6",
-    "p": 26,
+    "p": 27,
     "q": "Vous devez permettre au DSI de vérifier que le rapport PDF reçu a bien été émis par l'auditeur et n'a pas été modifié. Quelle solution choisir ?",
     "o": [
      "Protéger le PDF par un mot de passe communiqué dans le même courriel",
@@ -754,7 +754,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J3-7",
-    "p": 30,
+    "p": 31,
     "q": "Le rapport d'audit de TéléSuivi liste les failles exploitables de la plateforme. Quelle diffusion est adaptée ?",
     "o": [
      "Envoi à toute la liste de diffusion du personnel pour la transparence",
@@ -765,7 +765,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J3-8",
-    "p": 34,
+    "p": 35,
     "q": "Correctif critique absent depuis six mois. Pourquoi 1 : maintenance annulée. 2 : arrêt refusé par le service médical. 3 : aucun repli pour les soins. 4 : serveur non redondé. Quelle cause racine traiter ?",
     "o": [
      "La fenêtre de maintenance du week-end a été annulée au dernier moment",
@@ -776,7 +776,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J3-9",
-    "p": 37,
+    "p": 38,
     "q": "L'audit constate un compte d'ancien soignant actif. L'équipe supprime ce compte, sans rien changer à ses processus de départ. De quel niveau de réponse s'agit-il ?",
     "o": [
      "Une action préventive, car elle empêche tout futur incident",
@@ -787,7 +787,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J3-10",
-    "p": 41,
+    "p": 42,
     "q": "Quels éléments doit contenir chaque ligne d'un plan d'actions ? (plusieurs réponses)",
     "o": [
      "Un responsable désigné pour la mener",
@@ -800,7 +800,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J3-11",
-    "p": 43,
+    "p": 44,
     "q": "Deux actions sont à planifier. A : appliquer un correctif critique sur la plateforme exposée à Internet. B : harmoniser le fond d'écran des postes de formation. Comment les ordonner ?",
     "o": [
      "A d'abord, car elle traite une faille exposée et critique",
@@ -811,7 +811,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J3-12",
-    "p": 47,
+    "p": 48,
     "q": "Quatre incidents ont été résolus en 2 h, 6 h, 4 h et 12 h. Quel est le MTTR, délai moyen de résolution ?",
     "o": [
      "24 heures",
@@ -822,7 +822,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J3-13",
-    "p": 51,
+    "p": 52,
     "q": "L'administrateur affirme avoir corrigé la version du serveur web. Quelle preuve permet à l'auditeur de clôturer l'action ?",
     "o": [
      "Un courriel de l'administrateur indiquant que la mise à jour est faite",
@@ -833,7 +833,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J3-14",
-    "p": 53,
+    "p": 54,
     "q": "Quel indicateur permet de suivre l'efficacité de l'action corrective « revue trimestrielle des comptes » ?",
     "o": [
      "Le nombre de réunions organisées sur la sécurité dans l'année",
@@ -844,7 +844,7 @@ AC.QUESTIONS = {
    },
    {
     "num": "J3-15",
-    "p": 60,
+    "p": 61,
     "q": "Un établissement dispose d'une politique de sécurité formelle, appliquée à chaque projet et revue chaque année, mais ses pratiques ne s'adaptent pas automatiquement à l'évolution des menaces. Quel niveau du cadre NIST CSF lui correspond ?",
     "o": [
      "Niveau 1, Partiel",
